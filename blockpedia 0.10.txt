@@ -1,0 +1,73 @@
+--Nature--
+9267183930 = grass block
+9267089500 = dirt
+9334541839 = oak log
+116967750138374 = spruce log
+12522432721 = oak leaves
+138507908035321 = spruce leaves
+8525603966 = sand
+9228568599 = red sand
+103837167255168 = gravel
+13265510739 =  cactus
+93089706512387 = clay
+7696395981 = water
+9886286732 = lava
+16236855952 = sugar cane
+8676746437 = stone
+11831416050 = bedrock
+120163951644399 = coal ore
+16491873682 = iron ore
+108018516121999 = gold ore
+77919604507246 = redstone ore
+5328690050 = diamond ore
+4714662147 = emerald ore
+90051880697883 = andesite
+13500836875 = diorite
+99534441792897 = granite
+10480259773 = obsidian
+109012184189183 = spawner
+9994130132 = unknown
+131920788191689 = end stone
+11413425551 = wool
+
+--Building--
+5625184464 = oak planks
+96786806270208 = spruce planks
+11384458772 = glass
+9552050403 = oak door
+9195663975 = oak trapdoor
+136862562590284 = spruce door
+5003953441 = cobblestone
+13017216585 = bricks
+17387120711 = ladder
+17463063556 = nether bricks
+99224885320560 = fence
+--Utility--
+13066421602 = crafting table
+3496767625 = jukebox side/note block
+3496766514 = jukebox top
+--Paintings--
+8705815709 = wither
+114514042345859 = skull on fire
+9793427241 = flower skull
+9651294329 = creebet
+16446928773 = horizon
+109804725816853 = cluttered creebet
+14137045837 = match
+9793427240 = fireman
+14137029194 = angel
+131485822145431 = pool
+4795643707 = mini-man
+9729782975 = books
+11936488425 = hiker
+17715904930 = plain
+
+
+
+
+
+
+
+
+
+
