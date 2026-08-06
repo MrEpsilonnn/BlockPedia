@@ -1,0 +1,99 @@
+--Nature--
+9267183930 = grass block
+9267089500 = dirt
+9334541839 = oak log
+116967750138374 = spruce log
+12522432721 = oak leaves
+138507908035321 = spruce leaves
+8525603966 = sand
+9228568599 = red sand
+120884186339230 = sandstone
+103837167255168 = gravel
+13265510739 =  cactus
+93089706512387 = clay
+7696395981 = water
+9886286732 = lava
+16236855952 = sugar cane
+8676746437 = stone
+11831416050 = bedrock
+120163951644399 = coal ore
+16491873682 = iron ore
+108018516121999 = gold ore
+77919604507246 = redstone ore
+5328690050 = diamond ore
+4714662147 = emerald ore
+90051880697883 = andesite
+13500836875 = diorite
+99534441792897 = granite
+10480259773 = obsidian
+109012184189183 = spawner
+9994130132 = unknown
+131920788191689 = end stone
+11413425551 = wool
+15565120053 = world border
+101133303899560 = vines
+17777930250 = grass
+13990937949 = farmland
+--Building--
+5625184464 = oak planks
+96786806270208 = spruce planks
+11384458772 = glass
+9552050403 = oak door
+5404134054 = iron door
+9195663975 = oak trapdoor
+133261901587112 = dark oak door
+136862562590284 = spruce door
+5003953441 = cobblestone
+3463874453 = mossy cobblestone
+13017216585 = bricks
+17387120711 = ladder
+17463063556 = nether bricks
+99224885320560 = fence
+101611292243832 = quartz block
+4820941365 = diamond block
+8677286748 = iron block
+8843448894 = gold block
+11425725278 = emerald block
+5901361400 = bookshelf
+5132413910 = iron bars
+8139086777 = stone bricks
+100936241255194 = prismarine bricks
+--Redstone--
+126332664368181 = redstone lamp
+123111210150708 = dust
+89616449169395 = redstone block
+--Utility--
+13066421602 = crafting table
+3496767625 = jukebox side/note block
+3496766514 = jukebox top
+71450069 = furnace(on)
+14934285205 = furnace(off)
+72949846393081 = beacon
+5995110935 = bed
+5522032314 = tnt
+56749932 = chest
+--Paintings--
+8705815709 = wither
+114514042345859 = skull on fire
+9793427241 = flower skull
+9651294329 = creebet
+16446928773 = horizon
+109804725816853 = cluttered creebet
+14137045837 = match
+9793427240 = fireman
+14137029194 = angel
+131485822145431 = pool
+4795643707 = mini-man
+9729782975 = books
+11936488425 = hiker
+17715904930 = plain
+
+
+
+
+
+
+
+
+
+
